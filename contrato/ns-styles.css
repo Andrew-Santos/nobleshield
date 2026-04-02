@@ -1,0 +1,562 @@
+/* ============================================================
+   NOBLE SHIELD SECURITY — GERADOR DE CONTRATOS
+   Design: clean, branco, tipografia clara
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:wght@400;500;600&display=swap');
+
+.ns-module {
+    --navy:       #0A1E2E;
+    --gold:       #C49A45;
+    --gold-light: #e8d5a3;
+    --gold-bg:    #faf7f0;
+    --border:     #e4e4e7;
+    --border-light: #f0f0f2;
+    --text:       #1a1a1a;
+    --text-2:     #52525b;
+    --text-3:     #a1a1aa;
+    --bg:         #f8f8f9;
+    --white:      #ffffff;
+    --success:    #16a34a;
+    --danger:     #dc2626;
+    --warning:    #d97706;
+    --radius:     6px;
+    --shadow:     0 1px 3px rgba(0,0,0,.06), 0 4px 12px rgba(0,0,0,.04);
+    --transition: 0.15s ease;
+}
+
+.ns-module *, .ns-module *::before, .ns-module *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.ns-module {
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 14px;
+    color: var(--text);
+    background: var(--bg);
+    min-height: 100vh;
+}
+
+/* ─── TOPBAR ─── */
+.ns-topbar {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 0 32px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.ns-topbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ns-topbar-logo {
+    height: 32px;
+    width: auto;
+    display: block;
+}
+
+.ns-topbar-divider {
+    width: 1px;
+    height: 20px;
+    background: var(--border);
+}
+
+.ns-topbar-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-3);
+    letter-spacing: 0.04em;
+}
+
+.ns-topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ─── BOTÕES ─── */
+.ns-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0 16px;
+    height: 36px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    border: 1px solid transparent;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+    white-space: nowrap;
+}
+
+.ns-btn i { font-size: 15px; flex-shrink: 0; }
+
+.ns-btn-primary {
+    background: var(--navy);
+    color: var(--white);
+    border-color: var(--navy);
+}
+.ns-btn-primary:hover { background: #0f2840; }
+
+.ns-btn-outline {
+    background: var(--white);
+    color: var(--text);
+    border-color: var(--border);
+}
+.ns-btn-outline:hover { border-color: #c4c4c8; background: var(--bg); }
+
+.ns-btn-ghost {
+    background: transparent;
+    color: var(--danger);
+    border-color: transparent;
+}
+.ns-btn-ghost:hover { background: #fef2f2; }
+
+.ns-btn-sm {
+    height: 30px;
+    padding: 0 12px;
+    font-size: 12px;
+}
+
+/* ─── LAYOUT ─── */
+.ns-layout {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 28px 24px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* ─── CACHE BANNER ─── */
+.ns-cache-banner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: var(--gold-bg);
+    border: 1px solid var(--gold-light);
+    border-radius: var(--radius);
+    font-size: 12.5px;
+    color: #7c5c1e;
+}
+
+/* ─── CARD ─── */
+.ns-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.ns-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border-light);
+    gap: 12px;
+}
+
+.ns-card-header-left {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.ns-card-header-left i {
+    font-size: 16px;
+    color: var(--gold);
+}
+
+.ns-card-header h2 {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: -0.01em;
+}
+
+.ns-card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* ─── BADGE ─── */
+.ns-badge-preset {
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--text-3);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 2px 8px;
+    border-radius: 20px;
+    letter-spacing: 0.04em;
+}
+
+/* ─── GRID ─── */
+.ns-grid { display: grid; gap: 12px; }
+.ns-grid-2 { grid-template-columns: 1fr 1fr; }
+.ns-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+.ns-grid-4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+.ns-span-2 { grid-column: span 2; }
+.ns-span-3 { grid-column: span 3; }
+
+/* ─── FIELD ─── */
+.ns-field { display: flex; flex-direction: column; gap: 5px; }
+
+.ns-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-2);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.ns-input, .ns-select, .ns-textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 13.5px;
+    color: var(--text);
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 8px 11px;
+    transition: var(--transition);
+    width: 100%;
+    outline: none;
+}
+
+.ns-input:focus, .ns-select:focus, .ns-textarea:focus {
+    border-color: var(--navy);
+    box-shadow: 0 0 0 2px rgba(10,30,46,.07);
+}
+
+.ns-textarea { resize: vertical; line-height: 1.55; min-height: 80px; }
+
+.ns-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24'%3E%3Cpath fill='%23a1a1aa' d='M7 10l5 5 5-5H7z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding-right: 30px;
+}
+
+/* ─── INPUT COM ADDON (busca) ─── */
+.ns-input-addon {
+    display: flex;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: var(--transition);
+}
+.ns-input-addon:focus-within { border-color: var(--navy); box-shadow: 0 0 0 2px rgba(10,30,46,.07); }
+.ns-input-addon .ns-input { border: none; border-radius: 0; box-shadow: none; flex: 1; }
+.ns-input-addon .ns-input:focus { box-shadow: none; }
+
+.ns-addon-btn {
+    background: var(--bg);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    color: var(--text-2);
+    transition: var(--transition);
+    flex-shrink: 0;
+}
+.ns-addon-btn:hover { background: var(--border-light); color: var(--navy); }
+.ns-addon-btn i { font-size: 15px; }
+
+/* ─── SPINNER ─── */
+.ns-spinner {
+    width: 14px; height: 14px;
+    border: 2px solid var(--border);
+    border-top-color: var(--navy);
+    border-radius: 50%;
+    animation: ns-spin 0.6s linear infinite;
+    display: inline-block;
+}
+.hidden { display: none !important; }
+@keyframes ns-spin { to { transform: rotate(360deg); } }
+
+/* ─── INFO BOX ─── */
+.ns-info-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px 13px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 12.5px;
+    color: var(--text-2);
+    line-height: 1.5;
+}
+.ns-info-box i { font-size: 14px; color: var(--text-3); flex-shrink: 0; margin-top: 1px; }
+.ns-info-box code { font-size: 11px; background: var(--border-light); padding: 1px 5px; border-radius: 3px; }
+
+/* ─── CONTRATADA DISPLAY ─── */
+.ns-contratada-display {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+.ns-display-item { display: flex; flex-direction: column; gap: 3px; }
+.ns-display-item label {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-3);
+}
+.ns-display-item span { font-size: 13px; color: var(--text); }
+
+/* ─── LABEL PRESET ─── */
+.ns-label-preset {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gold);
+    background: var(--gold-bg);
+    border: 1px solid var(--gold-light);
+    padding: 1px 6px;
+    border-radius: 10px;
+    margin-left: 4px;
+    vertical-align: middle;
+}
+
+/* ─── ESCALA SEMANAL ─── */
+.ns-escala-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ns-escala-dias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.ns-escala-dia-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--white);
+    cursor: pointer;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--text-2);
+    transition: var(--transition);
+    user-select: none;
+}
+.ns-escala-dia-btn:hover { border-color: #c4c4c8; }
+.ns-escala-dia-btn.ativo {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+}
+
+.ns-escala-horarios-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.ns-escala-hora-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: var(--bg);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius);
+}
+
+.ns-escala-hora-dia {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-2);
+    width: 90px;
+    flex-shrink: 0;
+}
+
+.ns-escala-hora-row .ns-input {
+    width: 110px;
+    flex: none;
+    font-size: 13px;
+    padding: 5px 9px;
+    height: 32px;
+}
+
+.ns-escala-hora-sep {
+    font-size: 12px;
+    color: var(--text-3);
+}
+
+.ns-escala-preview {
+    font-size: 12.5px;
+    color: var(--text-2);
+    line-height: 1.6;
+    padding: 10px 13px;
+    background: var(--gold-bg);
+    border: 1px solid var(--gold-light);
+    border-radius: var(--radius);
+}
+.ns-escala-preview strong { color: var(--text); }
+
+/* ─── PREVIEW VALOR ─── */
+.ns-valor-preview {
+    display: none;
+    align-items: baseline;
+    gap: 8px;
+    padding: 10px 14px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+.ns-valor-preview.visible { display: flex; }
+.ns-preview-label { font-size: 11px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.06em; }
+.ns-preview-valor { font-size: 18px; font-weight: 600; color: var(--navy); font-variant-numeric: tabular-nums; }
+.ns-preview-detalhe { font-size: 12px; color: var(--text-2); }
+
+/* ─── CLÁUSULAS ─── */
+.ns-clausulas-lista { display: flex; flex-direction: column; gap: 8px; }
+
+.ns-clausulas-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 32px 20px;
+    color: var(--text-3);
+    text-align: center;
+}
+.ns-clausulas-empty i { font-size: 28px; }
+.ns-clausulas-empty p { font-size: 13px; line-height: 1.55; }
+
+.ns-clausula-item {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--white);
+    overflow: hidden;
+    transition: opacity 0.2s, transform 0.2s;
+}
+.ns-clausula-item.ns-preset-clause { border-left: 3px solid var(--gold); }
+.ns-clausula-item.ns-dragging { opacity: 0.45; }
+.ns-clausula-item.ns-drag-over { border-color: var(--navy); }
+.ns-clausula-item.ns-clausula-saindo { opacity: 0; transform: translateX(-8px); }
+
+.ns-clausula-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.ns-clausula-handle {
+    display: flex;
+    align-items: center;
+    padding: 0 8px 0 0;
+    color: var(--text-3);
+    cursor: grab;
+    font-size: 16px;
+}
+
+.ns-clausula-conteudo { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+
+.ns-clausula-num { font-size: 11px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.ns-clausula-remover {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-3);
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: var(--transition);
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+.ns-clausula-remover:hover { background: #fef2f2; color: var(--danger); }
+
+/* ─── NOTIFICAÇÃO ─── */
+.ns-notif {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(12px);
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 24px rgba(0,0,0,.10);
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text);
+    opacity: 0;
+    transition: opacity 0.2s, transform 0.2s;
+    pointer-events: none;
+    z-index: 999;
+    white-space: nowrap;
+}
+.ns-notif.visible { opacity: 1; transform: translateX(-50%) translateY(0); }
+.ns-notif i { font-size: 16px; }
+.ns-notif.success { border-left: 3px solid var(--success); }
+.ns-notif.success i { color: var(--success); }
+.ns-notif.error   { border-left: 3px solid var(--danger); }
+.ns-notif.error i { color: var(--danger); }
+.ns-notif.warning { border-left: 3px solid var(--warning); }
+.ns-notif.warning i { color: var(--warning); }
+.ns-notif.info    { border-left: 3px solid var(--navy); }
+.ns-notif.info i  { color: var(--navy); }
+
+/* ─── VIGÊNCIA INFO ─── */
+.ns-vigencia-info {
+    padding: 10px 13px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 12.5px;
+    color: var(--text-2);
+    line-height: 1.55;
+}
+
+/* ─── MOBILE ─── */
+@media (max-width: 768px) {
+    .ns-topbar { padding: 0 16px; }
+    .ns-btn span { display: none; }
+    .ns-btn { padding: 0 10px; }
+    .ns-layout { padding: 16px 12px 60px; }
+    .ns-card-body { padding: 14px; }
+    .ns-grid-2, .ns-grid-3, .ns-grid-4 { grid-template-columns: 1fr; }
+    .ns-span-2, .ns-span-3 { grid-column: span 1; }
+    .ns-contratada-display { grid-template-columns: 1fr 1fr; }
+    .ns-topbar-label { display: none; }
+    .ns-topbar-divider { display: none; }
+}

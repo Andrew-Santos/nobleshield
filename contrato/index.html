@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noble Shield Security — Gerador de Contratos</title>
+
+    <!-- Phosphor Icons (gratuito, CDN) -->
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
+
+    <!-- Estilos do módulo -->
+    <link rel="stylesheet" href="ns-styles.css">
+
+    <style>
+        /* Reset mínimo para a página */
+        html, body {
+            margin: 0;
+            padding: 0;
+            background: #F7F5FB;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════
+         O módulo é montado aqui
+    ═══════════════════════════════════════════ -->
+    <div id="ns-root"></div>
+
+    <!-- ═══ SCRIPTS (ordem importa) ═══ -->
+    <script src="ns-data.js"></script>
+    <script src="ns-actions.js"></script>
+    <script src="ns-ui.js"></script>
+
+    <script>
+        // Inicializa assim que o DOM estiver pronto
+        document.addEventListener('DOMContentLoaded', function () {
+            window.NS_UI.renderizar();
+        });
+    </script>
+
+</body>
+</html>
