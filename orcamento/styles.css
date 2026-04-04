@@ -516,6 +516,7 @@ body {
 .company-branding img {
     width: 160px;
     height: auto;
+    filter: brightness(0);
 }
 
 .phone, .email {
