@@ -6,7 +6,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:wght@400;500;600&display=swap');
 
 .ns-module {
-    --navy:       #0A1E2E;
+    --navy:       #000000;
     --gold:       #C49A45;
     --gold-light: #e8d5a3;
     --gold-bg:    #faf7f0;
@@ -108,7 +108,7 @@
     color: var(--white);
     border-color: var(--navy);
 }
-.ns-btn-primary:hover { background: #0f2840; }
+.ns-btn-primary:hover { background: #222222; }
 
 .ns-btn-outline {
     background: var(--white);
@@ -241,7 +241,7 @@
 
 .ns-input:focus, .ns-select:focus, .ns-textarea:focus {
     border-color: var(--navy);
-    box-shadow: 0 0 0 2px rgba(10,30,46,.07);
+    box-shadow: 0 0 0 2px rgba(0,0,0,.07);
 }
 
 .ns-textarea { resize: vertical; line-height: 1.55; min-height: 80px; }
@@ -262,7 +262,7 @@
     overflow: hidden;
     transition: var(--transition);
 }
-.ns-input-addon:focus-within { border-color: var(--navy); box-shadow: 0 0 0 2px rgba(10,30,46,.07); }
+.ns-input-addon:focus-within { border-color: var(--navy); box-shadow: 0 0 0 2px rgba(0,0,0,.07); }
 .ns-input-addon .ns-input { border: none; border-radius: 0; box-shadow: none; flex: 1; }
 .ns-input-addon .ns-input:focus { box-shadow: none; }
 
