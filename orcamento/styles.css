@@ -5,8 +5,8 @@
 }
 
 :root {
-    --primary-blue: #0A1E46;
-    --secondary-blue: #0d2240;
+    --primary-blue: #000000;
+    --secondary-blue: #111111;
     --gold: #D09D47;
     --gold-dark: #b88a3d;
     --danger: #dc2626;
@@ -277,7 +277,7 @@ body {
 .btn-primary {
     background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
     color: white;
-    box-shadow: 0 2px 8px rgba(10, 30, 70, 0.3);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
 .btn-primary:hover:not(:disabled) {
@@ -935,14 +935,37 @@ body {
     }
     
     /* Ajustes para o modal mobile */
+    .modal-content {
+        padding: 0;
+    }
+    
+    #modalPreview {
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+        overflow-y: auto;
+        display: block;
+    }
+    
     #modalPreview .a4-preview {
-        width: 90vw;
-        transform: scale(0.4);
-        transform-origin: top center;
+        width: 210mm;
+        min-width: 210mm;
+        max-width: 210mm;
+        transform: scale(0.45);
+        transform-origin: top left;
+        margin: 0;
+        margin-left: calc((100vw - (210mm * 0.45)) / 2);
     }
     
     #modalPreview .page {
         width: 210mm;
+        min-height: 297mm;
+    }
+    
+    /* Garantir que o grid de cliente permaneça em 2 colunas */
+    #modalPreview .client-grid {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 2rem !important;
     }
 }
 
@@ -1004,113 +1027,5 @@ body {
 
     .page {
         border-bottom: none;
-    }
-}
-
-/* Mobile */
-@media (max-width: 768px) {
-    body {
-        overflow: auto;
-    }
-    
-    .container {
-        grid-template-columns: 1fr;
-        height: auto;
-        min-height: 100vh;
-    }
-    
-    .sidebar {
-        border-right: none;
-        border-bottom: 3px solid var(--gold);
-        max-height: none;
-    }
-    
-    .company-header {
-        padding: 0.85rem;
-    }
-    
-    .company-logo {
-        width: 110px;
-    }
-    
-    .tabs {
-        padding: 0.6rem 0.5rem 0;
-    }
-    
-    .tab {
-        padding: 0.65rem 0.5rem;
-        font-size: 0.68rem;
-    }
-    
-    .tab span {
-        display: inline;
-    }
-    
-    .list-container {
-        max-height: 300px;
-    }
-    
-    .action-buttons {
-        padding: 0.65rem;
-    }
-    
-    .preview-container {
-        min-height: auto;
-        height: auto;
-    }
-    
-    .preview-controls {
-        display: none;
-    }
-    
-    .preview-wrapper {
-        display: none;
-    }
-    
-    .mobile-preview-button {
-        display: block;
-        padding: 2rem 1rem;
-        text-align: center;
-    }
-    
-    .mobile-preview-button .btn {
-        max-width: 300px;
-        margin: 0 auto;
-        padding: 0.85rem 1.25rem;
-        font-size: 0.85rem;
-    }
-    
-    /* Ajustes para o modal mobile */
-    .modal-content {
-        padding: 0;
-    }
-    
-    #modalPreview {
-        width: 100%;
-        height: 100%;
-        overflow-x: hidden;
-        overflow-y: auto;
-        display: block;
-    }
-    
-    #modalPreview .a4-preview {
-        width: 210mm;
-        min-width: 210mm;
-        max-width: 210mm;
-        transform: scale(0.45);
-        transform-origin: top left;
-        margin: 0;
-        margin-left: calc((100vw - (210mm * 0.45)) / 2);
-    }
-    
-    #modalPreview .page {
-        width: 210mm;
-        min-height: 297mm;
-    }
-    
-    /* Garantir que o grid de cliente permaneça em 2 colunas */
-    #modalPreview .client-grid {
-        grid-template-columns: 1fr 1fr !important;
-        gap: 2rem !important;
     }
 }
