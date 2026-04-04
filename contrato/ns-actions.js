@@ -131,7 +131,7 @@ window.NS_Actions = {
 *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
 
 :root {
-    --navy:    #0A1E2E;
+    --navy:    #000000;
     --gold:    #C49A45;
     --gold-lt: #E8D5A3;
     --gold-bg: #faf7f0;
@@ -157,12 +157,6 @@ body {
 }
 
 /* ── Tabela estrutural ───────────────────────────────── */
-/*
- * Técnica: thead/tfoot numa <table> são repetidos pelo Chrome
- * em cada página impressa. O tbody ocupa o espaço restante.
- * height:297mm na tabela + height:100% no td = tbody sempre
- * preenche a página toda, empurrando o tfoot para o fundo.
- */
 .doc-table {
     width: 210mm;
     border-collapse: collapse;
